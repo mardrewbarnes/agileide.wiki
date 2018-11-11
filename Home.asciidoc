@@ -1,0 +1,1 @@
+AgileIDE reads and writes a file on your device purely for the purpose of saving and reloading the program that you create with AgileIDE. AgileIDE allows you to create a file this file is the only file access on your device. No sensitive information such as name or phone number is accessed by AgileIDE. This info is to conform with Google Play Privacy Policy requirements.
